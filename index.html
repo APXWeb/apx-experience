@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>APX — From idea to experience</title>
+<meta name="description" content="Experiência 3D da APX Web: como uma ideia se transforma em um site profissional.">
+<meta name="theme-color" content="#030406">
+<link rel="preload" href="./assets/stage.glb" as="fetch" crossorigin>
+  <script type="module" crossorigin src="./assets/index-DAZyWdL4.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CBTRkdXq.css">
+</head>
+<body>
+  <canvas id="gl" aria-hidden="true"></canvas>
+
+  <header class="hud-top">
+    <a class="brand" href="https://apxweb.github.io/apex-web/" aria-label="APX Web — site principal">
+      <img src="./assets/ui-logo.png" alt="APX" width="62" height="20">
+    </a>
+    <span class="title">From idea to experience</span>
+    <nav class="chapters" aria-label="Etapas">
+      <button data-go="0.00"><b>01</b> Ideia</button>
+      <button data-go="0.40"><b>02</b> Estrutura</button>
+      <button data-go="0.60"><b>03</b> Design</button>
+      <button data-go="0.76"><b>04</b> Camadas</button>
+      <button data-go="1.04"><b>05</b> Interação</button>
+      <button data-go="1.78"><b>06</b> Dispositivos</button>
+      <button data-go="3.00"><b>07</b> Projetos</button>
+    </nav>
+  </header>
+
+  <section class="caption" aria-live="polite">
+    <p class="kicker" id="kicker">01 — Ideia</p>
+    <h2 id="headline">Toda experiência começa com uma ideia.</h2>
+    <p class="body" id="body">Role para acompanhar como a APX transforma uma ideia em um site profissional.</p>
+    <a class="cta" id="cta" href="https://apxweb.github.io/apex-web/#contato"><span id="ctaText">Solicitar uma proposta</span> <i aria-hidden="true">→</i></a>
+    <div class="galnav" id="galnav" hidden><button id="prev" aria-label="Projeto anterior">←</button><span id="count"></span><button id="next" aria-label="Próximo projeto">→</button></div>
+  </section>
+
+  <div class="progress" aria-hidden="true"><i id="bar"></i></div>
+  <p class="hint" id="hint">Role para começar</p>
+  <div class="loader" id="loader"><span>APX</span><i id="loadbar"></i></div>
+  <pre class="perf" id="perf" hidden></pre>
+
+  <main class="scroll" aria-hidden="true"></main>
+</body>
+</html>
