@@ -2,46 +2,97 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>APX — From idea to experience</title>
-<meta name="description" content="Experiência 3D da APX Web: como uma ideia se transforma em um site profissional.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>APX Web: sites, sistemas e experiências digitais sob medida</title>
+<meta name="description" content="A APX Web desenvolve sites institucionais, agendamento, catálogos, lojas, sistemas e experiências em 3D, sob medida para o seu negócio.">
 <meta name="theme-color" content="#030406">
-<link rel="preload" href="./assets/stage.glb" as="fetch" crossorigin>
-  <script type="module" crossorigin src="./assets/index-DAZyWdL4.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CBTRkdXq.css">
+<link rel="canonical" href="https://apxweb.github.io/apx-experience/">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="APX Web">
+<meta property="og:title" content="APX Web: sites, sistemas e experiências digitais sob medida"><meta property="og:description" content="Agendamento, catálogos, lojas, sistemas e experiências em 3D, do primeiro site ao projeto mais avançado."><meta property="og:url" content="https://apxweb.github.io/apx-experience/">
+<meta property="og:image" content="https://apxweb.github.io/apx-experience/assets/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Logo da APX em metal diante de um anel de luz">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"APX Web","url":"https://apxweb.github.io/apx-experience/","image":"https://apxweb.github.io/apx-experience/assets/og.jpg","email":"apxweb10@gmail.com","telephone":"+5511944815707","areaServed":"BR","sameAs":["https://www.instagram.com/apxweb.oficial"],"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Sites institucionais","description":"Quem você é, o que faz e como falar com você, em qualquer tela."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Agendamento e reservas","description":"O cliente marca pelo site, sem depender de mensagem ou telefone."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Catálogos digitais","description":"Produtos organizados, com busca e filtros que levam direto ao item."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Lojas e marketplaces","description":"Da vitrine ao pedido, com carrinho, área do cliente e painel para administrar."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Sistemas e gestão de dados","description":"Cadastros, painéis e acompanhamento feitos para a rotina da sua empresa."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Design e animações","description":"Identidade visual e movimento que dão vida ao site sem pesar."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Experiências em 3D","description":"Produtos e histórias que o visitante explora na tela, como nesta página."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Integrações e automações","description":"O site conectado ao WhatsApp, à agenda e às ferramentas que você já usa."}}]}</script>
+<link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon-16.png">
+<link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+<script>
+// a experiência 3D só liga em aparelhos que dão conta; nos outros fica a página em HTML
+(function () { try {
+  var q = new URLSearchParams(location.search), c = document.createElement('canvas').getContext('webgl2', { failIfMajorPerformanceCaveat: !q.has('forcar3d') })
+  if (c && !q.has('texto')) document.documentElement.className = 'v3d'
+  if (c) c.getExtension('WEBGL_lose_context').loseContext()
+} catch (e) {} })()
+</script>
+  <script type="module" crossorigin src="./assets/index-bX-tUd9O.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D4G2QN-o.css">
 </head>
 <body>
-  <canvas id="gl" aria-hidden="true"></canvas>
+  <a class="skip" href="?texto">Ver a versão em texto, sem 3D</a>
 
-  <header class="hud-top">
-    <a class="brand" href="https://apxweb.github.io/apex-web/" aria-label="APX Web — site principal">
-      <img src="./assets/ui-logo.png" alt="APX" width="62" height="20">
-    </a>
-    <span class="title">From idea to experience</span>
-    <nav class="chapters" aria-label="Etapas">
-      <button data-go="0.00"><b>01</b> Ideia</button>
-      <button data-go="0.40"><b>02</b> Estrutura</button>
-      <button data-go="0.60"><b>03</b> Design</button>
-      <button data-go="0.76"><b>04</b> Camadas</button>
-      <button data-go="1.04"><b>05</b> Interação</button>
-      <button data-go="1.78"><b>06</b> Dispositivos</button>
-      <button data-go="3.00"><b>07</b> Projetos</button>
-    </nav>
-  </header>
+  <div id="app">
+    <canvas id="gl" aria-hidden="true"></canvas>
 
-  <section class="caption" aria-live="polite">
-    <p class="kicker" id="kicker">01 — Ideia</p>
-    <h2 id="headline">Toda experiência começa com uma ideia.</h2>
-    <p class="body" id="body">Role para acompanhar como a APX transforma uma ideia em um site profissional.</p>
-    <a class="cta" id="cta" href="https://apxweb.github.io/apex-web/#contato"><span id="ctaText">Solicitar uma proposta</span> <i aria-hidden="true">→</i></a>
-    <div class="galnav" id="galnav" hidden><button id="prev" aria-label="Projeto anterior">←</button><span id="count"></span><button id="next" aria-label="Próximo projeto">→</button></div>
-  </section>
+    <header class="hud-top">
+      <a class="brand" href="#experiencia" aria-label="APX Web, voltar ao início"><img src="./assets/ui-logo.png" alt="APX" width="62" height="20"></a>
+      <span class="title">From idea to experience</span>
+      <nav class="site" id="site" aria-label="Principal">
+        <a href="#experiencia">Experiência</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#solucoes">Soluções</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="site"><span>Menu</span></button>
+    </header>
 
-  <div class="progress" aria-hidden="true"><i id="bar"></i></div>
-  <p class="hint" id="hint">Role para começar</p>
-  <div class="loader" id="loader"><span>APX</span><i id="loadbar"></i></div>
-  <pre class="perf" id="perf" hidden></pre>
+    <section class="caption">
+      <div class="live" aria-live="polite">
+        <p class="kicker" id="kicker"></p>
+        <h2 id="headline"></h2>
+      </div>
+      <ul class="sols" id="sols"></ul>
+      <p class="body" id="body"></p>
+      <a class="cta" id="cta" href="#contato"><span id="ctaText"></span> <i aria-hidden="true">→</i></a>
+      <div class="galnav" id="galnav" hidden><button id="prev">←</button><span id="count"></span><button id="next">→</button></div>
+    </section>
 
-  <main class="scroll" aria-hidden="true"></main>
+    <section class="contact" id="contact" aria-label="Contato" inert>
+      <h2>Vamos criar algo extraordinário?</h2>
+      <form id="ask">
+        <p>Sou <input name="nome" aria-label="Seu nome" placeholder="seu nome" autocomplete="name" required>
+        e quero <select name="quer" aria-label="O que você precisa"></select>
+        para <input name="para" aria-label="Seu negócio ou projeto" placeholder="meu negócio" autocomplete="organization" required></p>
+        <div class="send"><button class="cta" value="wa">Pedir proposta no WhatsApp</button><button class="alt" value="mail">ou por e-mail</button></div>
+      </form>
+      <ul class="links" id="links"></ul>
+    </section>
+
+    <div class="local">
+      <nav class="chapters" aria-label="Etapas da experiência">
+        <button data-go="0.00"><b>01</b> Ideia</button>
+        <button data-go="0.40"><b>02</b> Estrutura</button>
+        <button data-go="0.60"><b>03</b> Design</button>
+        <button data-go="0.76"><b>04</b> Camadas</button>
+        <button data-go="1.04"><b>05</b> Interação</button>
+        <button data-go="1.78"><b>06</b> Dispositivos</button>
+      </nav>
+      <nav class="chapters cats" id="cats" aria-label="Categorias de projetos"></nav>
+      <p class="always" id="always"></p>
+    </div>
+    <div class="progress" aria-hidden="true"><i id="bar"></i></div>
+    <p class="hint" id="hint">Role para começar</p>
+    <div class="veil" id="veil" aria-hidden="true"></div>
+    <div class="loader" id="loader"><span>APX</span><i id="loadbar"></i><p>Sites, sistemas e experiências digitais sob medida</p></div>
+    <pre class="perf" id="perf" hidden></pre>
+    <div class="scroll" id="scroll" aria-hidden="true"></div>
+  </div>
+
+  <main class="static">
+  <header><img src="./assets/ui-logo.png" alt="APX Web" width="93" height="30"><nav aria-label="Principal"><a href="#projetos">Projetos</a><a href="#solucoes">Soluções</a><a href="#contato">Contato</a></nav></header>
+  <section class="s-hero" id="experiencia"><img src="./assets/capa.jpg" alt="" width="1200" height="630"><h1>Sites, sistemas e experiências digitais sob medida.</h1><p>Do primeiro site de um pequeno negócio a projetos mais avançados. Em todo projeto: acompanhamento direto, revisões com você, publicação e suporte.</p><a class="cta" href="#contato">Pedir proposta</a></section>
+  <section id="projetos"><h2>Projetos que você pode abrir</h2><h3>Experiências 3D</h3><ul class="s-proj"><li><a href="https://apxweb.github.io/veltris/" target="_blank" rel="noopener"><img loading="lazy" src="./assets/gallery/veltris_s.webp" alt="" width="960" height="540"><strong>VELTRIS</strong></a><p>Relojoaria de luxo em 3D: o relógio é desmontado peça por peça conforme a rolagem.</p><small>Projeto conceitual, marca fictícia</small></li><li><a href="https://apxweb.github.io/monster-experience/" target="_blank" rel="noopener"><img loading="lazy" src="./assets/gallery/monster_s.webp" alt="" width="960" height="540"><strong>Monster Energy, a jornada</strong></a><p>Experiência 3D guiada pela rolagem sobre a linha da marca no Brasil.</p><small>Projeto conceitual, não afiliado à marca</small></li></ul><h3>Sites</h3><ul class="s-proj"><li><a href="https://apxweb.github.io/famiglia-mancini-proposta-2/" target="_blank" rel="noopener"><img loading="lazy" src="./assets/gallery/mancini_s.webp" alt="" width="960" height="540"><strong>Famiglia Mancini</strong></a><p>Uma página para a família e uma para cada casa da Rua Avanhandava, com reserva, cardápio e endereço.</p><small>Proposta conceitual, sem vínculo oficial</small></li><li><a href="https://apxweb.github.io/saint-tropez-experience/" target="_blank" rel="noopener"><img loading="lazy" src="./assets/gallery/tropez_s.webp" alt="" width="960" height="540"><strong>Saint Tropez</strong></a><p>A página é a fachada da confeitaria, iluminada por um sol que atravessa a tela com a rolagem.</p><small>Proposta conceitual, sem vínculo oficial</small></li><li><a href="https://apxweb.github.io/arxen-security/" target="_blank" rel="noopener"><img loading="lazy" src="./assets/gallery/arxen_s.webp" alt="" width="960" height="540"><strong>ARXEN Security</strong></a><p>Catálogo de cibersegurança com busca e filtros por fabricante, produto e categoria.</p><small>Proposta de site</small></li><li><a href="https://apxweb.github.io/ams-componentes/" target="_blank" rel="noopener"><img loading="lazy" src="./assets/gallery/ams_s.webp" alt="" width="960" height="540"><strong>AMS Componentes</strong></a><p>Site institucional com área de RH em demonstração interativa.</p><small>Projeto conceitual, autorizado pela AMS</small></li><li><a href="https://apxweb.github.io/casa-mirante/" target="_blank" rel="noopener"><img loading="lazy" src="./assets/gallery/mirante_s.webp" alt="" width="960" height="540"><strong>Casa Mirante</strong></a><p>Um imóvel no litoral da Bahia, do voo de drone aos ambientes.</p><small>Apresentação demonstrativa</small></li><li><a href="https://apxweb.github.io/apex-web/portfolio-projects/psicologia/index.html" target="_blank" rel="noopener"><img loading="lazy" src="./assets/gallery/anima_s.webp" alt="" width="960" height="540"><strong>Ânima Psicologia</strong></a><p>Agendamento online, remarcação e área do paciente para um consultório.</p><small>Demonstração, consultório fictício</small></li><li><a href="https://apxweb.github.io/apex-web/portfolio-projects/barbearia/index.html" target="_blank" rel="noopener"><img loading="lazy" src="./assets/gallery/imperio_s.webp" alt="" width="960" height="540"><strong>Barbearia Império</strong></a><p>Horário marcado pelo site, com serviços, preços e aviso de aberto ou fechado.</p><small>Demonstração, barbearia fictícia</small></li></ul><h3>Sistemas</h3><ul class="s-proj"><li><a href="https://apxweb.github.io/apex-web/portfolio-projects/arcx-finance/index.html" target="_blank" rel="noopener"><img loading="lazy" src="./assets/gallery/arcx_s.webp" alt="" width="960" height="540"><strong>Arcx Finance</strong></a><p>Compra e venda de criptomoedas via PIX. Segue no ar como demonstração, com autorização do fundador.</p><small>Trabalho real, empresa encerrada</small></li><li><a href="https://apxweb.github.io/apex-web/portfolio-projects/vanta/index.html" target="_blank" rel="noopener"><img loading="lazy" src="./assets/gallery/vanta_s.webp" alt="" width="960" height="540"><strong>VANTA</strong></a><p>Marketplace completo: dá para comprar, acompanhar o pedido e administrar a loja.</p><small>Demonstração, loja fictícia</small></li><li><a href="https://apxweb.github.io/apex-web/portfolio-projects/norte/index.html" target="_blank" rel="noopener"><img loading="lazy" src="./assets/gallery/norte_s.webp" alt="" width="960" height="540"><strong>NORTE</strong></a><p>Vagas por profissão e região, com mapa, comparação de carreiras e painel administrativo.</p><small>Demonstração, plataforma fictícia</small></li></ul></section>
+  <section id="solucoes"><h2>O que a APX desenvolve</h2><dl><dt>Sites institucionais</dt><dd>Quem você é, o que faz e como falar com você, em qualquer tela.</dd><dt>Agendamento e reservas</dt><dd>O cliente marca pelo site, sem depender de mensagem ou telefone.</dd><dt>Catálogos digitais</dt><dd>Produtos organizados, com busca e filtros que levam direto ao item.</dd><dt>Lojas e marketplaces</dt><dd>Da vitrine ao pedido, com carrinho, área do cliente e painel para administrar.</dd><dt>Sistemas e gestão de dados</dt><dd>Cadastros, painéis e acompanhamento feitos para a rotina da sua empresa.</dd><dt>Design e animações</dt><dd>Identidade visual e movimento que dão vida ao site sem pesar.</dd><dt>Experiências em 3D</dt><dd>Produtos e histórias que o visitante explora na tela, como nesta página.</dd><dt>Integrações e automações</dt><dd>O site conectado ao WhatsApp, à agenda e às ferramentas que você já usa.</dd></dl></section>
+  <section><h2>Depoimentos</h2><figure><blockquote>Eles fizeram o site exatamente do jeito que eu queria, ficou muito prático e fácil de usar e principalmente com um visual muito bonito, eles são muito bons em negociar o preço também, chegamos num acordo bom para todos no final. Recomendo bastante o trabalho deles.</blockquote><figcaption>Vitor Spinola, ARCX Finance<small>A ARCX Finance encerrou as atividades, mas o Vitor permitiu que o projeto continuasse no nosso portfólio como demonstração.</small></figcaption></figure><figure><blockquote>A APX desenvolveu o novo site da AMS Componentes Elétricos e o resultado superou nossas expectativas. O site ficou moderno e muito mais funcional: nossos clientes encontram os produtos com facilidade, os contatos de todo o Brasil ficaram acessíveis em poucos cliques, e ganhamos uma área exclusiva para o RH. O atendimento foi atencioso do início ao fim, eles entenderam o que precisávamos e ainda sugeriram melhorias. Recomendo!</blockquote><figcaption>Adele Spinola, AMS Componentes Elétricos<small>Projeto conceitual feito com autorização da AMS, que segue com o site oficial dela.</small></figcaption></figure></section>
+  <section id="contato"><h2>Vamos criar algo extraordinário?</h2><ul class="links"><li><a href="https://wa.me/5511944815707?text=Ol%C3%A1!%20Vi%20o%20site%20da%20APX%20Web%20e%20quero%20saber%20mais." target="_blank" rel="noopener"><span>WhatsApp</span>(11) 94481-5707</a></li><li><a href="mailto:apxweb10@gmail.com" target="_blank" rel="noopener"><span>E-mail</span>apxweb10@gmail.com</a></li><li><a href="https://www.instagram.com/apxweb.oficial" target="_blank" rel="noopener"><span>Instagram</span>@apxweb.oficial</a></li></ul></section>
+</main>
 </body>
 </html>
